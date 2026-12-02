@@ -38,11 +38,11 @@ You can find my CV [here](/cv/).
 ### Teaching and research assistantships {#teaching}
 • Public Economics, USI Lugano BSc (English track) - Fall 2026 - T.A. for Prof. [V. Rotondi](https://www.valentinarotondi.eu/curriculum-vitae)<br>
 • Regional and Urban Economics, USI Lugano BSc (English track) - Fall 2026 - T.A. for Prof. [R. Parchet](https://sites.google.com/site/raphaelparchet/home)<br>
-• Microeconomics, USI Lugano MSc (Italian track) - Fall 2024, 2025 and 2026 - T.A. for Prof. F. Mazzonna<br>
-• Causal Inference for Policy Evaluation, USI Lugano MSc (English track) - Spring 2026 - T.A. for Prof. F. Mazzonna<br>
-• Public Economics, USI Lugano BSc (Italian track) - Fall 2025 - T.A. for Prof. F. Mazzonna<br>
-• Economics for Communication, USI Lugano BSc (Italian track) - Fall 2024 - T.A. for Prof. F. Mazzonna and Prof. [B. Antonioli Mantegazzini](https://search.usi.ch/it/persone/75e9ec9e2450d661e6e66447654a6db3/antonioli-mantegazzini-barbara)<br>
-• R.A. on the SNF project [Institutional Foundations of Industrialization, Financialization, and Globalization of the Swiss Economy. Evidence from 140 Years of the Commercial Registry](https://data.snf.ch/grants/grant/209465) - 2023-2024 - PI: Prof. R. Parchet<br>
+• Microeconomics, USI Lugano MSc (Italian track) - Fall 2024, 2025 and 2026 - T.A. for Prof. [F. Mazzonna](https://sites.google.com/site/fabriziomazzonna/home)<br>
+• Causal Inference for Policy Evaluation, USI Lugano MSc (English track) - Spring 2026 - T.A. for Prof. [F. Mazzonna](https://sites.google.com/site/fabriziomazzonna/home)<br>
+• Public Economics, USI Lugano BSc (Italian track) - Fall 2025 - T.A. for Prof. [F. Mazzonna](https://sites.google.com/site/fabriziomazzonna/home)<br>
+• Economics for Communication, USI Lugano BSc (Italian track) - Fall 2024 - T.A. for Prof. [F. Mazzonna](https://sites.google.com/site/fabriziomazzonna/home) and Prof. [B. Antonioli Mantegazzini](https://search.usi.ch/it/persone/75e9ec9e2450d661e6e66447654a6db3/antonioli-mantegazzini-barbara)<br>
+• R.A. on the SNF project [Institutional Foundations of Industrialization, Financialization, and Globalization of the Swiss Economy. Evidence from 140 Years of the Commercial Registry](https://data.snf.ch/grants/grant/209465) - 2023-2024 - PI: Prof. [R. Parchet](https://sites.google.com/site/raphaelparchet/home)<br>
 
 ---
 
